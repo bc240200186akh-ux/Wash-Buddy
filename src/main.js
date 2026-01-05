@@ -1,4 +1,8 @@
 import './style.css';
+import { inject } from '@vercel/analytics';
+
+// Inject Vercel Web Analytics
+inject();
 
 document.addEventListener('DOMContentLoaded', () => {
   // Mobile Menu Logic
